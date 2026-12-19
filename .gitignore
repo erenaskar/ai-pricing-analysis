@@ -1,0 +1,21 @@
+# --- Veri: ham ve işlenmiş CSV'ler GitHub'a gitmesin ---
+data/raw/*.csv
+data/processed/*.csv
+data/processed/*.parquet
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- PyCharm / editörler ---
+.idea/
+.vscode/
+
+# --- macOS ---
+.DS_Store
