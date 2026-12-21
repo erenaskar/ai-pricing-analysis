@@ -19,3 +19,6 @@ venv/
 
 # --- macOS ---
 .DS_Store
+
+# --- Kişisel notlar (GitHub'a gitmesin) ---
+notlar/
